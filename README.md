@@ -2,6 +2,8 @@
 
 سيرفر Node صغير لغرفة دردشة، من غير أي مكتبات خارجية: ملف سيرفر واحد، وملف CLI واحد.
 
+![مستودع غرفة الدردشة](https://abdelaleem26.github.io/portfolio/images/chat-room.jpg)
+
 ## التشغيل
 
 ```bash
