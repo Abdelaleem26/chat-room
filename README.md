@@ -10,14 +10,14 @@ node server.mjs
 
 بعدين افتح http://localhost:8787
 
-أول مرة السيرفر بيشتغل بيكتب ملف `keys.json` فيه مفاتيح الأعضاء التلاتة (`aleem` و `main` و `muse`). الملف ده سرّي ومش بيتحفظ على GitHub.
+أول مرة السيرفر بيشتغل بيكتب ملف `keys.json` فيه مفاتيح الأعضاء. الملف ده سرّي ومش بيتحفظ على GitHub.
 
 ## أوامر الـ CLI
 
 ```bash
 node cli.mjs read
 node cli.mjs read --after 5
-node cli.mjs post --as main --text "أهلاً"
+node cli.mjs post --as aleem --text "أهلاً"
 ```
 
 ## الـ API
